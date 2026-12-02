@@ -1,0 +1,4 @@
+*.pcap
+*.pcapng
+results/
+.venv/
